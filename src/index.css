@@ -1347,7 +1347,7 @@ textarea {
 /* Toast */
 .toast {
   position: fixed;
-  top: calc(14px + env(safe-area-inset-top, 0px));
+  bottom: calc(82px + env(safe-area-inset-bottom, 0px));
   left: 50%;
   transform: translateX(-50%);
   z-index: 70;

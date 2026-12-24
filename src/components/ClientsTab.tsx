@@ -320,7 +320,7 @@ export function ClientsTab({
           <div className="modal-sheet">
             <div className="modal-header">
               <h2 className="modal-title">Nuevo cliente</h2>
-              <button type="button" className="icon-btn" onClick={() => setShowNewClient(false)}>
+              <button type="button" className="icon-btn" aria-label="Cerrar" onClick={() => setShowNewClient(false)}>
                 <X size={18} />
               </button>
             </div>
@@ -392,7 +392,7 @@ export function ClientsTab({
                   </p>
                 )}
               </div>
-              <button type="button" className="icon-btn" onClick={() => setSelectedClientId(null)}>
+              <button type="button" className="icon-btn" aria-label="Cerrar" onClick={() => setSelectedClientId(null)}>
                 <X size={18} />
               </button>
             </div>

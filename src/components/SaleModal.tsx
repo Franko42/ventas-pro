@@ -206,47 +206,45 @@ export function SaleModal({
             </div>
           </div>
 
-          <div className="form-grid-2">
-            <div className="field">
-              <span className="field-label">Cantidad</span>
-              <div className="stepper">
-                <button
-                  type="button"
-                  onClick={() => setQuantity((q) => Math.max(1, q - 1))}
-                  aria-label="Restar cantidad"
-                >
-                  −
-                </button>
-                <input
-                  id="sale-qty-input"
-                  type="number"
-                  min="1"
-                  className="tabular"
-                  value={quantity}
-                  onChange={(e) => setQuantity(Math.max(1, Number.parseInt(e.target.value, 10) || 1))}
-                />
-                <button
-                  type="button"
-                  onClick={() => setQuantity((q) => q + 1)}
-                  aria-label="Sumar cantidad"
-                >
-                  +
-                </button>
-              </div>
-            </div>
-
-            <div className="field">
-              <label htmlFor="sale-date-input" className="field-label">
-                Fecha y hora
-              </label>
+          <div className="field">
+            <span className="field-label">Cantidad</span>
+            <div className="stepper">
+              <button
+                type="button"
+                onClick={() => setQuantity((q) => Math.max(1, q - 1))}
+                aria-label="Restar cantidad"
+              >
+                −
+              </button>
               <input
-                id="sale-date-input"
-                type="datetime-local"
-                className="input"
-                value={dateInput}
-                onChange={(e) => setDateInput(e.target.value)}
+                id="sale-qty-input"
+                type="number"
+                min="1"
+                className="tabular"
+                value={quantity}
+                onChange={(e) => setQuantity(Math.max(1, Number.parseInt(e.target.value, 10) || 1))}
               />
+              <button
+                type="button"
+                onClick={() => setQuantity((q) => q + 1)}
+                aria-label="Sumar cantidad"
+              >
+                +
+              </button>
             </div>
+          </div>
+
+          <div className="field">
+            <label htmlFor="sale-date-input" className="field-label">
+              Fecha y hora
+            </label>
+            <input
+              id="sale-date-input"
+              type="datetime-local"
+              className="input"
+              value={dateInput}
+              onChange={(e) => setDateInput(e.target.value)}
+            />
           </div>
 
           {/* Live Profit Preview */}
