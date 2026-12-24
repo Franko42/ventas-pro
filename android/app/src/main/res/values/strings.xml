@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ventas Pro</string>
+    <string name="title_activity_main">Ventas Pro</string>
+    <string name="package_name">com.franko42.ventaspro</string>
+    <string name="custom_url_scheme">com.franko42.ventaspro</string>
+</resources>
